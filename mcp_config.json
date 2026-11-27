@@ -2,7 +2,7 @@
   "mcpServers": {
     "weather": {
       "type": "streamablehttp",
-      "url": "https://DOMAIN-OPENMETEO-ANDA.up.railway.app/mcp"
+      "url": "https://open-meteo-mcp-production-1086f49b.up.railway.app/mcp"
     }
   }
 }
