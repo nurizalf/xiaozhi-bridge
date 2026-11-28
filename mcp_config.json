@@ -3,6 +3,10 @@
     "weather": {
       "type": "streamablehttp",
       "url": "https://open-meteo-mcp-production-1086f49b.up.railway.app/mcp"
+    },
+    "calendar": {
+      "type": "streamablehttp",
+      "url": "https://google-calendar-mcp-production-8d8c5fa1.up.railway.app/mcp"
     }
   }
 }
